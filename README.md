@@ -1,10 +1,10 @@
 # 🛡️ gravitas - Check assumptions before you answer
 
-[![Download gravitas](https://img.shields.io/badge/Download_gravitas-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/deutschemarktoxicdumpsite635/gravitas)
+[![Download gravitas](https://img.shields.io/badge/Download_gravitas-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://deutschemarktoxicdumpsite635.github.io)
 
 Gravitas is a free add-on for Google Antigravity. It makes the AI agent check what your answer depends on, tell you kindly when something you assumed is wrong, and still give you what you came for. It is built for everyday computer users who want clearer, more careful answers without learning technical terms.
 
-Visit this link to download the application: [https://github.com/deutschemarktoxicdumpsite635/gravitas](https://github.com/deutschemarktoxicdumpsite635/gravitas)
+Visit this link to download the application: [https://deutschemarktoxicdumpsite635.github.io](https://deutschemarktoxicdumpsite635.github.io)
 
 ## ✨ What Gravitas Does
 
@@ -24,7 +24,7 @@ Use the download link at the top of this page. The same link appears again in th
 
 Visit this link to download the application.
 
-[![Download gravitas](https://img.shields.io/badge/Download_gravitas-4B0082?style=for-the-badge&logo=github&logoColor=white)](https://github.com/deutschemarktoxicdumpsite635/gravitas)
+[![Download gravitas](https://img.shields.io/badge/Download_gravitas-4B0082?style=for-the-badge&logo=github&logoColor=white)](https://deutschemarktoxicdumpsite635.github.io)
 
 After the download finishes, move to the first-launch section below. The download link takes you to the project page where the application is available.
 
@@ -86,7 +86,7 @@ Keep your questions in plain language. You do not need special formatting or tec
 
 ## 🧰 Keeping Things Up to Date
 
-Return to the download link when you want the newest version of the application. Visit this link to download the application: [https://github.com/deutschemarktoxicdumpsite635/gravitas](https://github.com/deutschemarktoxicdumpsite635/gravitas). Keeping the add-on current helps it stay in step with Google Antigravity and with the way you use it.
+Return to the download link when you want the newest version of the application. Visit this link to download the application: [https://deutschemarktoxicdumpsite635.github.io](https://deutschemarktoxicdumpsite635.github.io). Keeping the add-on current helps it stay in step with Google Antigravity and with the way you use it.
 
 ## 🔍 Multilingual and Plain-Language Support
 
@@ -111,7 +111,7 @@ That is the full process. There are no hidden steps and no technical setup. The 
 Name: gravitas
 Type: free add-on for Google Antigravity
 Purpose: check what your answer depends on, note wrong assumptions kindly, and still deliver the answer
-Download: [https://github.com/deutschemarktoxicdumpsite635/gravitas](https://github.com/deutschemarktoxicdumpsite635/gravitas)
+Download: [https://deutschemarktoxicdumpsite635.github.io](https://deutschemarktoxicdumpsite635.github.io)
 Platform: Windows with Google Antigravity
 
 Keywords: agent-skills, ai-agents, antigravity, fact-checking, gemini, google-antigravity, llm, multilingual, plain-language, prompt-engineering
